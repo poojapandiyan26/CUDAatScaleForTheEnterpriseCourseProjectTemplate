@@ -1,0 +1,8 @@
+build/
+data/input/*.ppm
+data/output/**/*.ppm
+data/output/*.ppm
+!data/input/.gitkeep
+!data/output/.gitkeep
+__pycache__/
+*.log
